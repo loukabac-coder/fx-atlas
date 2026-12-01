@@ -23,15 +23,15 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-11-30 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-11-30 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-01 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-01 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-11-30 |
-| XM | policy | 2.5 | OK | BCE | date 2026-11-30 |
+| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-01 |
+| XM | policy | 2.5 | OK | BCE | date 2026-12-01 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | XM | y10 | 4.173788 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
@@ -55,10 +55,10 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | SE | y10 | 3.16832 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
 | SE | cible | 2 % (IPCF) | OK | https://www.riksbank.se/en-gb/monetary-policy/the-inflation- | mention « 2 per cent for the CPIF » retrouvée sur la page officielle |
 | SE | dirigeant | Erik Thedéen | OK | Wikidata + site officiel | https://www.riksbank.se/en-gb/about-the-riksbank/organisation/the-executive-board/ |
-| SE | calendrier | 6 dates | OK | https://www.riksbank.se/en-gb/press-and-published/calendar/ |  |
+| SE | calendrier | 5 dates | OK | https://www.riksbank.se/en-gb/press-and-published/calendar/ |  |
 | NO | policy | 4.5 | OK | BIS (Banque des règlements internationaux) | date 2026-11-19 |
 | NO | cpi | 3.57 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| NO | y10 | 4.433045 | REFUSÉE | OCDE (taux à long terme, moyenne mensuelle) | date plus ancienne que la valeur gardée (2026-11) |
+| NO | y10 | 4.187333 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | NO | cible | 2 % (IPC) | OK | https://www.norges-bank.no/en/topics/Monetary-policy/Mandate | mention « close to 2 percent » retrouvée sur la page officielle |
 | NO | dirigeant | Ida Wolden Bache | OK | Wikidata + site officiel | https://www.norges-bank.no/en/topics/about/Organisation/The-Executive-Board/ |
 | NO | calendrier | 9 dates | OK | https://www.norges-bank.no/en/news-events/calendar/policy-ra |  |
