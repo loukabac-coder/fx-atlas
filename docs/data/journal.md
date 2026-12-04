@@ -1,9 +1,11 @@
 ## Journal du robot FX Atlas
 
-Données essentielles manquantes ou pas à jour : **0** (0%)
+Données essentielles manquantes ou pas à jour : **1** (2%)
 
 | Pays | Donnée | Valeur | Statut | Source | Détail |
 |---|---|---|---|---|---|
+| -- | téléchargement | n/d | ERREUR | BCE FM DFR | FetchError: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV -> HTTP  |
+| -- | téléchargement | n/d | ERREUR | BCE EXR | FetchError: https://data-api.ecb.europa.eu/service/data/EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+GBP+ |
 | US | policy | 3.875 | OK | BIS (Banque des règlements internationaux) | date 2026-11-30 |
 | US | cpi | 3.74 | OK | BIS (indices de prix nationaux) | date 2026-09 |
 | US | y10 | 5.13 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
@@ -25,15 +27,14 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-03 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-03 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-04 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-04 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-03 |
-| XM | policy | 2.5 | OK | BCE | date 2026-12-03 |
+| XM | policy | 2.5 | REFUSÉE | BIS (Banque des règlements internationaux) | date plus ancienne que la valeur gardée (2026-12-03) |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | XM | y10 | 4.173788 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
@@ -60,7 +61,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | SE | calendrier | 9 dates | OK | https://www.riksbank.se/en-gb/press-and-published/calendar/ |  |
 | NO | policy | 4.5 | OK | BIS (Banque des règlements internationaux) | date 2026-11-30 |
 | NO | cpi | 3.57 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| NO | y10 | 4.187333 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| NO | y10 | 4.433045 | REFUSÉE | OCDE (taux à long terme, moyenne mensuelle) | date plus ancienne que la valeur gardée (2026-11) |
 | NO | cible | 2 % (IPC) | OK | https://www.norges-bank.no/en/topics/Monetary-policy/Mandate | mention « close to 2 percent » retrouvée sur la page officielle |
 | NO | dirigeant | Ida Wolden Bache | OK | Wikidata + site officiel | https://www.norges-bank.no/en/topics/about/Organisation/The-Executive-Board/ |
 | NO | calendrier | 9 dates | OK | https://www.norges-bank.no/en/news-events/calendar/policy-ra |  |
@@ -132,23 +133,23 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | -- | téléchargement | n/d | ERREUR | cible NZ | FetchError: https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/monetary-policy |
 | NZ | cible | 2 | À VÉRIFIER | https://www.rbnz.govt.nz/monetary-policy/about-monetary-poli | page injoignable |
 | NZ | dirigeant | Anna Breman | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
-| FX | EUR/AUD | 1.6363 | OK | BCE | date 2026-12-03 |
-| FX | EUR/BRL | 6.0878 | OK | BCE | date 2026-12-03 |
-| FX | EUR/CAD | 1.5439 | OK | BCE | date 2026-12-03 |
-| FX | EUR/CHF | 0.9187 | OK | BCE | date 2026-12-03 |
-| FX | EUR/CNY | 7.2094 | OK | BCE | date 2026-12-03 |
-| FX | EUR/CZK | 24.331 | OK | BCE | date 2026-12-03 |
-| FX | EUR/GBP | 0.834 | OK | BCE | date 2026-12-03 |
-| FX | EUR/HUF | 369.48 | OK | BCE | date 2026-12-03 |
-| FX | EUR/IDR | 19926.61 | OK | BCE | date 2026-12-03 |
-| FX | EUR/INR | 100.6625 | OK | BCE | date 2026-12-03 |
-| FX | EUR/JPY | 173.61 | OK | BCE | date 2026-12-03 |
-| FX | EUR/KRW | 1430.79 | OK | BCE | date 2026-12-03 |
-| FX | EUR/MXN | 21.2791 | OK | BCE | date 2026-12-03 |
-| FX | EUR/NOK | 10.677 | OK | BCE | date 2026-12-03 |
-| FX | EUR/NZD | 2.0041 | OK | BCE | date 2026-12-03 |
-| FX | EUR/PLN | 4.4325 | OK | BCE | date 2026-12-03 |
-| FX | EUR/SEK | 11.2225 | OK | BCE | date 2026-12-03 |
-| FX | EUR/TRY | 55.0911 | OK | BCE | date 2026-12-03 |
-| FX | EUR/USD | 1.0827 | OK | BCE | date 2026-12-03 |
-| FX | EUR/ZAR | 18.7806 | OK | BCE | date 2026-12-03 |
+| FX | EUR/AUD | 1.6363 | GARDÉE | BCE |  |
+| FX | EUR/BRL | 6.0878 | GARDÉE | BCE |  |
+| FX | EUR/CAD | 1.5439 | GARDÉE | BCE |  |
+| FX | EUR/CHF | 0.9187 | GARDÉE | BCE |  |
+| FX | EUR/CNY | 7.2094 | GARDÉE | BCE |  |
+| FX | EUR/CZK | 24.331 | GARDÉE | BCE |  |
+| FX | EUR/GBP | 0.834 | GARDÉE | BCE |  |
+| FX | EUR/HUF | 369.48 | GARDÉE | BCE |  |
+| FX | EUR/IDR | 19926.61 | GARDÉE | BCE |  |
+| FX | EUR/INR | 100.6625 | GARDÉE | BCE |  |
+| FX | EUR/JPY | 173.61 | GARDÉE | BCE |  |
+| FX | EUR/KRW | 1430.79 | GARDÉE | BCE |  |
+| FX | EUR/MXN | 21.2791 | GARDÉE | BCE |  |
+| FX | EUR/NOK | 10.677 | GARDÉE | BCE |  |
+| FX | EUR/NZD | 2.0041 | GARDÉE | BCE |  |
+| FX | EUR/PLN | 4.4325 | GARDÉE | BCE |  |
+| FX | EUR/SEK | 11.2225 | GARDÉE | BCE |  |
+| FX | EUR/TRY | 55.0911 | GARDÉE | BCE |  |
+| FX | EUR/USD | 1.0827 | GARDÉE | BCE |  |
+| FX | EUR/ZAR | 18.7806 | GARDÉE | BCE |  |
