@@ -10,8 +10,8 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | US | cible | 2 % (PCE) | OK | https://www.federalreserve.gov/faqs/economy_14400.htm | mention « 2 percent » retrouvée sur la page officielle |
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 20 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
-| CA | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-03 |
-| CA | policy | 2.5 | OK | Banque du Canada | date 2026-12-03 |
+| CA | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-04 |
+| CA | policy | 2.5 | OK | Banque du Canada | date 2026-12-04 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
@@ -25,22 +25,22 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-06 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-06 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-07 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-07 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-06 |
-| XM | policy | 2.5 | OK | BCE | date 2026-12-06 |
+| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-07 |
+| XM | policy | 2.5 | OK | BCE | date 2026-12-07 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | XM | y10 | 4.010258 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 18 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-03 |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-03 |
+| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-04 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-04 |
 | GB | cpi | 3.65 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
@@ -133,23 +133,23 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | -- | téléchargement | n/d | ERREUR | cible NZ | FetchError: https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/monetary-policy |
 | NZ | cible | 2 | À VÉRIFIER | https://www.rbnz.govt.nz/monetary-policy/about-monetary-poli | page injoignable |
 | NZ | dirigeant | Anna Breman | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
-| FX | EUR/AUD | 1.6444 | OK | BCE | date 2026-12-04 |
-| FX | EUR/BRL | 6.1604 | OK | BCE | date 2026-12-04 |
-| FX | EUR/CAD | 1.5412 | OK | BCE | date 2026-12-04 |
-| FX | EUR/CHF | 0.9223 | OK | BCE | date 2026-12-04 |
-| FX | EUR/CNY | 7.2049 | OK | BCE | date 2026-12-04 |
-| FX | EUR/CZK | 24.398 | OK | BCE | date 2026-12-04 |
-| FX | EUR/GBP | 0.83413 | OK | BCE | date 2026-12-04 |
-| FX | EUR/HUF | 369.65 | OK | BCE | date 2026-12-04 |
-| FX | EUR/IDR | 19880.54 | OK | BCE | date 2026-12-04 |
-| FX | EUR/INR | 100.427 | OK | BCE | date 2026-12-04 |
-| FX | EUR/JPY | 173.95 | OK | BCE | date 2026-12-04 |
-| FX | EUR/KRW | 1425.57 | OK | BCE | date 2026-12-04 |
-| FX | EUR/MXN | 21.3902 | OK | BCE | date 2026-12-04 |
-| FX | EUR/NOK | 10.7485 | OK | BCE | date 2026-12-04 |
-| FX | EUR/NZD | 2.0117 | OK | BCE | date 2026-12-04 |
-| FX | EUR/PLN | 4.449 | OK | BCE | date 2026-12-04 |
-| FX | EUR/SEK | 11.236 | OK | BCE | date 2026-12-04 |
-| FX | EUR/TRY | 55.082 | OK | BCE | date 2026-12-04 |
-| FX | EUR/USD | 1.0801 | OK | BCE | date 2026-12-04 |
-| FX | EUR/ZAR | 18.889 | OK | BCE | date 2026-12-04 |
+| FX | EUR/AUD | 1.6482 | OK | BCE | date 2026-12-07 |
+| FX | EUR/BRL | 6.1798 | OK | BCE | date 2026-12-07 |
+| FX | EUR/CAD | 1.5447 | OK | BCE | date 2026-12-07 |
+| FX | EUR/CHF | 0.9259 | OK | BCE | date 2026-12-07 |
+| FX | EUR/CNY | 7.2423 | OK | BCE | date 2026-12-07 |
+| FX | EUR/CZK | 24.387 | OK | BCE | date 2026-12-07 |
+| FX | EUR/GBP | 0.8367 | OK | BCE | date 2026-12-07 |
+| FX | EUR/HUF | 369.35 | OK | BCE | date 2026-12-07 |
+| FX | EUR/IDR | 19963.79 | OK | BCE | date 2026-12-07 |
+| FX | EUR/INR | 100.751 | OK | BCE | date 2026-12-07 |
+| FX | EUR/JPY | 174.31 | OK | BCE | date 2026-12-07 |
+| FX | EUR/KRW | 1425.84 | OK | BCE | date 2026-12-07 |
+| FX | EUR/MXN | 21.5174 | OK | BCE | date 2026-12-07 |
+| FX | EUR/NOK | 10.744 | OK | BCE | date 2026-12-07 |
+| FX | EUR/NZD | 2.0119 | OK | BCE | date 2026-12-07 |
+| FX | EUR/PLN | 4.43 | OK | BCE | date 2026-12-07 |
+| FX | EUR/SEK | 11.214 | OK | BCE | date 2026-12-07 |
+| FX | EUR/TRY | 55.4345 | OK | BCE | date 2026-12-07 |
+| FX | EUR/USD | 1.0865 | OK | BCE | date 2026-12-07 |
+| FX | EUR/ZAR | 18.9007 | OK | BCE | date 2026-12-07 |
