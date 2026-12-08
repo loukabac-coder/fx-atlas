@@ -25,17 +25,17 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-07 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-07 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-08 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-08 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-07 |
-| XM | policy | 2.5 | OK | BCE | date 2026-12-07 |
+| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-08 |
+| XM | policy | 2.5 | OK | BCE | date 2026-12-08 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| XM | y10 | 4.010258 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 18 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
@@ -48,7 +48,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | GB | calendrier | 16 dates | OK | https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc |  |
 | CH | policy | 0.0 | OK | BIS (Banque des règlements internationaux) | date 2026-12-01 |
 | CH | cpi | 1.46 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| CH | y10 | 0.51 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
+| CH | y10 | 0.58 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | CH | cible | 0–2 % (stabilité des prix ; écart calculé au milieu, 1 %) | OK | https://www.snb.ch/en/the-snb/mandates-goals/monetary-policy | mention « less than 2% » retrouvée sur la page officielle |
 | CH | dirigeant | Martin Schlegel | OK | Wikidata + site officiel | https://www.snb.ch/en/the-snb/organisation/supervisory-management-boards |
 | CH | calendrier | 14 dates | OK | https://www.snb.ch/en/ifor/media/id/media_events |  |
@@ -71,7 +71,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | PL | dirigeant | Adam Glapiński | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | CZ | policy | 4.0 | OK | BIS (Banque des règlements internationaux) | date 2026-11-30 |
 | CZ | cpi | 2.39 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| CZ | y10 | 5.372491 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-10 |
+| CZ | y10 | 5.242389 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | CZ | cible | 2 % (±1 pt) | OK | https://www.cnb.cz/en/monetary-policy/inflation-target/ | mention « 2% target » retrouvée sur la page officielle |
 | CZ | dirigeant | Aleš Michl | OK | Wikidata + site officiel | https://www.cnb.cz/en/about_cnb/bank-board/ |
 | CZ | calendrier | 16 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
@@ -123,7 +123,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | ID | calendrier | 12 dates | OK | https://www.bi.go.id/en/publikasi/kalender/default.aspx |  |
 | AU | policy | 4.85 | OK | BIS (Banque des règlements internationaux) | date 2026-11-26 |
 | AU | cpi | 3.92 | OK | BIS (indices de prix nationaux) | date 2026-09 |
-| AU | y10 | 5.02 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| AU | y10 | 4.993 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | AU | cible | 2–3 % (écart calculé au milieu, 2,5 %) | OK | https://www.rba.gov.au/inflation/overview.html | mention « between 2 and 3 per cent » retrouvée sur la page officielle |
 | AU | dirigeant | Michele Bullock | OK | Wikidata + site officiel | https://www.rba.gov.au/ |
 | AU | calendrier | 16 dates | OK | https://www.rba.gov.au/schedules-events/calendar/?topics=mon |  |
