@@ -10,8 +10,8 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | US | cible | 2 % (PCE) | OK | https://www.federalreserve.gov/faqs/economy_14400.htm | mention « 2 percent » retrouvée sur la page officielle |
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 20 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
-| CA | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-04 |
-| CA | policy | 2.5 | OK | Banque du Canada | date 2026-12-04 |
+| CA | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-07 |
+| CA | policy | 2.5 | OK | Banque du Canada | date 2026-12-07 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
@@ -35,12 +35,12 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-08 |
 | XM | policy | 2.5 | OK | BCE | date 2026-12-08 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| XM | y10 | 4.010258 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 18 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-04 |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-04 |
+| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-07 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-07 |
 | GB | cpi | 3.65 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
@@ -48,7 +48,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | GB | calendrier | 16 dates | OK | https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc |  |
 | CH | policy | 0.0 | OK | BIS (Banque des règlements internationaux) | date 2026-12-01 |
 | CH | cpi | 1.46 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| CH | y10 | 0.58 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| CH | y10 | 0.51 | REFUSÉE | OCDE (taux à long terme, moyenne mensuelle) | date plus ancienne que la valeur gardée (2026-11) |
 | CH | cible | 0–2 % (stabilité des prix ; écart calculé au milieu, 1 %) | OK | https://www.snb.ch/en/the-snb/mandates-goals/monetary-policy | mention « less than 2% » retrouvée sur la page officielle |
 | CH | dirigeant | Martin Schlegel | OK | Wikidata + site officiel | https://www.snb.ch/en/the-snb/organisation/supervisory-management-boards |
 | CH | calendrier | 14 dates | OK | https://www.snb.ch/en/ifor/media/id/media_events |  |
@@ -71,7 +71,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | PL | dirigeant | Adam Glapiński | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | CZ | policy | 4.0 | OK | BIS (Banque des règlements internationaux) | date 2026-11-30 |
 | CZ | cpi | 2.39 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| CZ | y10 | 5.242389 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| CZ | y10 | 5.372491 | REFUSÉE | OCDE (taux à long terme, moyenne mensuelle) | date plus ancienne que la valeur gardée (2026-11) |
 | CZ | cible | 2 % (±1 pt) | OK | https://www.cnb.cz/en/monetary-policy/inflation-target/ | mention « 2% target » retrouvée sur la page officielle |
 | CZ | dirigeant | Aleš Michl | OK | Wikidata + site officiel | https://www.cnb.cz/en/about_cnb/bank-board/ |
 | CZ | calendrier | 16 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
@@ -123,7 +123,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | ID | calendrier | 12 dates | OK | https://www.bi.go.id/en/publikasi/kalender/default.aspx |  |
 | AU | policy | 4.85 | OK | BIS (Banque des règlements internationaux) | date 2026-11-26 |
 | AU | cpi | 3.92 | OK | BIS (indices de prix nationaux) | date 2026-09 |
-| AU | y10 | 4.993 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
+| AU | y10 | 5.02 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | AU | cible | 2–3 % (écart calculé au milieu, 2,5 %) | OK | https://www.rba.gov.au/inflation/overview.html | mention « between 2 and 3 per cent » retrouvée sur la page officielle |
 | AU | dirigeant | Michele Bullock | OK | Wikidata + site officiel | https://www.rba.gov.au/ |
 | AU | calendrier | 16 dates | OK | https://www.rba.gov.au/schedules-events/calendar/?topics=mon |  |
@@ -133,23 +133,23 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | -- | téléchargement | n/d | ERREUR | cible NZ | FetchError: https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/monetary-policy |
 | NZ | cible | 2 | À VÉRIFIER | https://www.rbnz.govt.nz/monetary-policy/about-monetary-poli | page injoignable |
 | NZ | dirigeant | Anna Breman | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
-| FX | EUR/AUD | 1.6482 | OK | BCE | date 2026-12-07 |
-| FX | EUR/BRL | 6.1798 | OK | BCE | date 2026-12-07 |
-| FX | EUR/CAD | 1.5447 | OK | BCE | date 2026-12-07 |
-| FX | EUR/CHF | 0.9259 | OK | BCE | date 2026-12-07 |
-| FX | EUR/CNY | 7.2423 | OK | BCE | date 2026-12-07 |
-| FX | EUR/CZK | 24.387 | OK | BCE | date 2026-12-07 |
-| FX | EUR/GBP | 0.8367 | OK | BCE | date 2026-12-07 |
-| FX | EUR/HUF | 369.35 | OK | BCE | date 2026-12-07 |
-| FX | EUR/IDR | 19963.79 | OK | BCE | date 2026-12-07 |
-| FX | EUR/INR | 100.751 | OK | BCE | date 2026-12-07 |
-| FX | EUR/JPY | 174.31 | OK | BCE | date 2026-12-07 |
-| FX | EUR/KRW | 1425.84 | OK | BCE | date 2026-12-07 |
-| FX | EUR/MXN | 21.5174 | OK | BCE | date 2026-12-07 |
-| FX | EUR/NOK | 10.744 | OK | BCE | date 2026-12-07 |
-| FX | EUR/NZD | 2.0119 | OK | BCE | date 2026-12-07 |
-| FX | EUR/PLN | 4.43 | OK | BCE | date 2026-12-07 |
-| FX | EUR/SEK | 11.214 | OK | BCE | date 2026-12-07 |
-| FX | EUR/TRY | 55.4345 | OK | BCE | date 2026-12-07 |
-| FX | EUR/USD | 1.0865 | OK | BCE | date 2026-12-07 |
-| FX | EUR/ZAR | 18.9007 | OK | BCE | date 2026-12-07 |
+| FX | EUR/AUD | 1.6488 | OK | BCE | date 2026-12-08 |
+| FX | EUR/BRL | 6.2513 | OK | BCE | date 2026-12-08 |
+| FX | EUR/CAD | 1.5469 | OK | BCE | date 2026-12-08 |
+| FX | EUR/CHF | 0.9278 | OK | BCE | date 2026-12-08 |
+| FX | EUR/CNY | 7.2381 | OK | BCE | date 2026-12-08 |
+| FX | EUR/CZK | 24.485 | OK | BCE | date 2026-12-08 |
+| FX | EUR/GBP | 0.8349 | OK | BCE | date 2026-12-08 |
+| FX | EUR/HUF | 368.8 | OK | BCE | date 2026-12-08 |
+| FX | EUR/IDR | 19955.01 | OK | BCE | date 2026-12-08 |
+| FX | EUR/INR | 100.369 | OK | BCE | date 2026-12-08 |
+| FX | EUR/JPY | 174.25 | OK | BCE | date 2026-12-08 |
+| FX | EUR/KRW | 1430.54 | OK | BCE | date 2026-12-08 |
+| FX | EUR/MXN | 21.5791 | OK | BCE | date 2026-12-08 |
+| FX | EUR/NOK | 10.6955 | OK | BCE | date 2026-12-08 |
+| FX | EUR/NZD | 2.0072 | OK | BCE | date 2026-12-08 |
+| FX | EUR/PLN | 4.4483 | OK | BCE | date 2026-12-08 |
+| FX | EUR/SEK | 11.2315 | OK | BCE | date 2026-12-08 |
+| FX | EUR/TRY | 55.3539 | OK | BCE | date 2026-12-08 |
+| FX | EUR/USD | 1.0846 | OK | BCE | date 2026-12-08 |
+| FX | EUR/ZAR | 18.8969 | OK | BCE | date 2026-12-08 |
