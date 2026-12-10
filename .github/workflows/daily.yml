@@ -1,16 +1,17 @@
 name: Mise à jour quotidienne des données
 on:
   schedule:
-    - cron: "17 5 * * *"    # vers 6 h 17 à Paris (heure d'hiver) : taux et inflation de la nuit
-    - cron: "47 15 * * 1-5" # après le fixing BCE (vers 16 h à Francfort) : taux de change du jour
-  workflow_dispatch:         # bouton « Run workflow » pour lancer à la main
-  push:                      # test sur la branche de développement uniquement
-    branches: [dev]
-    paths: ["robot/**", "config/**", ".github/workflows/daily.yml"]
+    - cron: "17 5 * * *"
+    - cron: "47 15 * * 1-5"
+    - cron: "17 19 * * 1-5" # après le FOMC (14 h à New York, été comme hiver)
+  workflow_dispatch:
+  push:
+    branches: [main, dev]
+    paths: ["robot/**", "tests/**", "config/**", ".github/workflows/daily.yml"]
 permissions:
   contents: write
 concurrency:
-  group: fx-atlas-data
+  group: fx-atlas-data-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   update:
@@ -27,16 +28,18 @@ jobs:
         id: robot
         continue-on-error: true
         run: python robot/update.py
-      - name: "Publier les données (même partielles, la dernière bonne valeur est toujours gardée)"
+      - name: Publier les dernières valeurs validées avec leur état réel
         run: |
           git config user.name "fx-atlas-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/data
-          git commit -m "Données du $(date -u +%Y-%m-%d) ($(date -u +%H:%M) UTC)" || echo "Aucun changement"
-          git pull --rebase -q origin "$GITHUB_REF_NAME" || true
-          git push origin "HEAD:$GITHUB_REF_NAME"
+          if ! git diff --cached --quiet; then
+            git commit -m "Données du $(date -u +%Y-%m-%d) ($(date -u +%H:%M) UTC)"
+            git pull --rebase -q origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
       - name: Échec visible si trop de données manquent
         if: steps.robot.outcome == 'failure'
         run: |
-          echo "::error::Le robot signale trop de données manquantes ou une erreur. Voir le journal ci-dessus et docs/data/journal.md."
+          echo "::error::Le robot signale trop de données absentes ou anciennes. Voir docs/data/journal.md."
           exit 1
