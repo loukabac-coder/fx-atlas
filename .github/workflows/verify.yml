@@ -7,10 +7,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,7 +24,41 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Vérifier la syntaxe JavaScript
         run: node --check docs/js/app.js
-      - name: Archiver les sources exactes testées
+      - name: Collecte réelle sans publication
+        id: live
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[live]'))
+        continue-on-error: true
+        run: python robot/update.py
+      - name: Vérification des résultats réels Fed
+        if: steps.live.outcome != 'skipped'
+        run: |
+          python - <<'PY'
+          import json, datetime, pathlib
+          data = pathlib.Path('docs/data')
+          atlas = json.loads((data/'atlas.json').read_text())
+          state = json.loads((data/'state.json').read_text())
+          history = json.loads((data/'history.json').read_text())
+          us = atlas['countries']['US']
+          p = us['metrics']['policy']
+          event = state.get('fed_decision')
+          assert event, 'Aucune décision Fed lue en direct'
+          now = datetime.datetime.now(datetime.timezone.utc)
+          checked = datetime.datetime.fromisoformat(event['checked_at'])
+          assert 0 <= (now-checked).total_seconds() < 1800, 'Lecture Fed ancienne'
+          assert event['effective_date'] <= now.date().isoformat(), 'Décision pas encore applicable'
+          assert p['value'] == event['value'] and p['range'] == event['range'], 'Fed non propagée'
+          assert p['status'] == 'ok', 'Taux Fed non validé'
+          assert us['meetings']['last']['decision']['method'] == 'official_statement'
+          assert history['countries']['US']['policy'][-1][1] == p['value'], 'Historique incohérent'
+          for c in atlas['countries'].values():
+              rate = c['metrics'].get('policy', {}).get('value')
+              spread = c['metrics'].get('carry_usd', {}).get('value')
+              if rate is not None:
+                  assert abs(spread - round(rate-p['value'], 3)) < 1e-8, c['code']
+          print(json.dumps({'generated_at': atlas['generated_at'], 'policy': p,
+              'last_meeting': us['meetings']['last'], 'quality': atlas['quality']}, ensure_ascii=False, indent=2))
+          PY
+      - name: Archiver les sources exactes et résultats testés
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -32,10 +69,7 @@ jobs:
             robot/
             tests/
             config/
-            docs/js/
-            docs/css/
-            docs/index.html
-            docs/data/
+            docs/
             .github/workflows/
             CLAUDE.md
             PROGRESS.md
