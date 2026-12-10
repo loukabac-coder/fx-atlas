@@ -1,6 +1,7 @@
 """Téléchargement HTTP avec nouvelles tentatives et délai maximal TOTAL par requête
-(un serveur qui envoie les octets au compte-gouttes ne peut pas bloquer le robot)."""
+(un serveur qui envoie les octets au compte-goutte ne peut pas bloquer le robot)."""
 import time
+import re
 
 import requests
 
@@ -24,8 +25,22 @@ class Resp:
 
     @property
     def text(self):
+        # requests defaults text/html without an HTTP charset to Latin-1.
+        # Respect the document's declared encoding instead of corrupting UTF-8
+        # spaces/fractions (the Fed uses a narrow no-break space after 1/4).
+        encoding = self.encoding
+        content_type = self.headers.get("Content-Type", "")
+        if "charset=" not in content_type.lower().replace(" ", ""):
+            if self.content.startswith(b"\xef\xbb\xbf"):
+                encoding = "utf-8-sig"
+            elif "html" in content_type.lower():
+                declaration = re.search(
+                    br"<meta\b[^>]*charset\s*=\s*[\"']?\s*([A-Za-z0-9._-]+)",
+                    self.content[:8192], re.I)
+                if declaration:
+                    encoding = declaration[1].decode("ascii")
         try:
-            return self.content.decode(self.encoding, errors="replace")
+            return self.content.decode(encoding, errors="replace")
         except LookupError:
             return self.content.decode("utf-8", errors="replace")
 
