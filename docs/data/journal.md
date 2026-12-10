@@ -25,15 +25,16 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-09 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-09 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-10 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-10 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
-| BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
-| BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-09 |
-| XM | policy | 2.5 | OK | BCE | date 2026-12-09 |
+| -- | téléchargement | n/d | ERREUR | page dirigeant BR | FetchError: https://www.bcb.gov.br/api/servico/sitebcb/copom/atas?quantidade=1 -> HTTP 504 |
+| BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
+| BR | calendrier | n/d | GARDÉ | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados | FetchError: https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados -> HTTP 504 |
+| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-10 |
+| XM | policy | 2.5 | OK | BCE | date 2026-12-10 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | XM | y10 | 4.010258 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
@@ -127,6 +128,7 @@ Données essentielles manquantes ou pas à jour : **0** (0%)
 | AU | cible | 2–3 % (écart calculé au milieu, 2,5 %) | OK | https://www.rba.gov.au/inflation/overview.html | mention « between 2 and 3 per cent » retrouvée sur la page officielle |
 | AU | dirigeant | Michele Bullock | OK | Wikidata + site officiel | https://www.rba.gov.au/ |
 | AU | calendrier | 16 dates | OK | https://www.rba.gov.au/schedules-events/calendar/?topics=mon |  |
+| AU | policy | 4.85 | ANCIEN | BIS (Banque des règlements internationaux) | réunion du 2026-12-08 pas encore reflétée |
 | NZ | policy | 2.75 | OK | BIS (Banque des règlements internationaux) | date 2026-11-27 |
 | NZ | cpi | 3.71 | OK | BIS (indices de prix nationaux) | date 2026-09 |
 | NZ | y10 | 4.78 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
