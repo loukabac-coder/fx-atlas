@@ -17,6 +17,7 @@ import traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calendars  # noqa: E402
 import sources as S  # noqa: E402
+import fed as F  # noqa: E402
 from validate import check, check_fx  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -111,9 +112,14 @@ def accept_metric(kind, code, cand, state, extra=None):
             return rec
         log(code, "", kind, None, "N/D", "aucune source")
         return {"value": None, "status": "nd"}
-    decision, why = check(kind, code, cand, prev, pend)
+    if cand.get("date") and cand["date"] > iso(TODAY):
+        decision, why = "reject", "date future : valeur non applicable aujourd'hui"
+    else:
+        decision, why = check(kind, code, cand, prev, pend)
     if decision == "accept":
-        state["good"][key] = {k: cand[k] for k in ("value", "date", "source", "series", "url") if k in cand}
+        state["good"][key] = {k: cand[k] for k in ("value", "date", "source", "series", "url", "range", "rate_note",
+            "announcement_date", "effective_date", "implementation_url", "checked_at",
+            "verified_through", "confirmation_date", "confirmation_url") if k in cand}
         state["pending"].pop(key, None)
         rec = dict(cand)
         age = days_old(cand.get("date"))
@@ -170,6 +176,12 @@ def main():
         official["BR"] = {"series": v[0], "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
                           "source": "Banco Central do Brasil", "id": "SGS 432 (Selic cible)"}
     us_range = safe("Fed de New York (fourchette)", S.nyfed_range)
+    fed_live = safe("Fed (communiqué FOMC + application)", F.fetch_latest, TODAY)
+    if fed_live:
+        state["fed_decision"] = fed_live
+    fed_decision = dict(fed_live or state.get("fed_decision") or {})
+    if fed_decision:
+        fed_decision["live"] = bool(fed_live)
 
     # ---------- 2. Inflation (BIS) ----------
     cpi = safe("BIS WS_LONG_CPI", S.bis_cpi_yoy, codes, start_hist[:7])
@@ -195,7 +207,7 @@ def main():
         code = c["code"]
         try:
             out_countries[code], hist_out[code] = build_country(
-                c, state, bis_rates, bis_url, official, us_range, cpi_series, cpi_url, gov, y10_series)
+                c, state, bis_rates, bis_url, official, us_range, cpi_series, cpi_url, gov, y10_series, fed_decision)
         except Exception as e:  # noqa: BLE001  — un pays ne fait jamais tomber les autres
             traceback.print_exc()
             log(code, "robot", "pays entier", None, "ERREUR", f"{type(e).__name__}: {e}")
@@ -203,6 +215,10 @@ def main():
             if prev:
                 out_countries[code] = prev
                 out_countries[code]["robot_error"] = "Erreur du robot aujourd'hui : données de la veille affichées."
+                for record in out_countries[code].get("metrics", {}).values():
+                    if record.get("value") is not None:
+                        record["status"] = "pas_a_jour"
+                hist_out[code] = load_json(os.path.join(DATA, "history.json"), {}).get("countries", {}).get(code, {})
 
     # ---------- 5. Métriques dérivées croisées ----------
     us = out_countries.get("US", {}).get("metrics", {}).get("policy", {})
@@ -217,10 +233,8 @@ def main():
     fx_block = build_fx(C, fx_series, fx_url, state, out_countries)
 
     # ---------- 6. Écriture ----------
-    essentials = [(k, m) for k, cc in out_countries.items() for m in ("policy", "cpi")]
-    missing = [f"{k}:{m}" for k, m in essentials
-               if out_countries[k]["metrics"].get(m, {}).get("status") in ("nd", "pas_a_jour", None)]
-    share = len(missing) / max(1, len(essentials))
+    missing = F.missing_essentials(codes, out_countries)
+    share = len(missing) / max(1, len(codes) * 2)
     changes = diff_changes(load_json(os.path.join(DATA, "atlas.json"), {}), out_countries)
     atlas = {"generated_at": NOW, "as_of": iso(TODAY), "countries": out_countries, "changes": changes,
              "quality": {"missing": missing, "missing_share": round(share, 3)}}
@@ -260,13 +274,14 @@ def diff_changes(prev_atlas, now):
 def derived(value, parts, how):
     st = "ok"
     for p in parts:
-        if p.get("status") in ("pas_a_jour", "ancien"):
-            st = "ancien" if st == "ok" else st
+        if p.get("status") not in ("ok", None):
+            st = "ancien"
     return {"value": round(value, 3), "status": st, "source": "Calcul FX Atlas", "note": how,
-            "date": max((p.get("date") or "") for p in parts) or None}
+            "date": max((p.get("date") or "") for p in parts) or None,
+            "component_dates": [p.get("date") for p in parts]}
 
 
-def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, cpi_url, gov, y10_series):
+def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, cpi_url, gov, y10_series, fed_decision=None):
     code = c["code"]
     metrics = {}
     hist = {}
@@ -295,14 +310,31 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
                 "series": f"WS_CBPOL D.{code}", "url": f"https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.{code}"}
     if series is None:
         series = [tuple(x) for x in state["history"].get(code, {}).get("policy", [])]
+    if code == "US":
+        direct = F.candidate(fed_decision, us_range, TODAY)
+        if direct:
+            cand = direct
+            prev = state["good"].get("US:policy")
+            # A daily confirmation can be newer than the effective date of an
+            # unchanged official decision. Keep its actual observation date.
+            if prev and prev.get("date", "") > cand["date"] and prev.get("value") == cand["value"]:
+                cand = dict(prev, **{k: v for k, v in direct.items() if k not in ("date", "source", "series", "url")})
     metrics["policy"] = accept_metric("policy", code, cand, state)
-    if code == "US" and us_range and metrics["policy"].get("value") is not None:
-        lo_, hi_, d_ = us_range
-        if abs((lo_ + hi_) / 2 - metrics["policy"]["value"]) < 0.01:
-            metrics["policy"]["range"] = [lo_, hi_]
-            metrics["policy"]["rate_note"] = f"Fourchette cible {lo_:.2f}–{hi_:.2f} % (Fed de New York, {d_}) ; valeur affichée = milieu de fourchette (convention BIS)."
-        else:
-            log(code, "Fed de New York", "fourchette", f"{lo_}-{hi_}", "ÉCART", "milieu différent du taux BIS : fourchette non affichée")
+    if code == "US":
+        pol = metrics["policy"]
+        # Never publish an unvalidated candidate in the historical chart.
+        saved = state["history"].get(code, {}).get("policy", [])
+        if pol.get("status") == "ok" and cand:
+            points = {d: v for d, v in [*(series or []), *saved] if d < pol["date"]}
+            points[pol["date"]] = pol["value"]
+            series = sorted(points.items())
+        elif saved:
+            series = [tuple(x) for x in saved]
+        if fed_decision and not fed_decision.get("live", True) and pol.get("announcement_date"):
+            confirmed = us_range and us_range[2] >= pol.get("verified_through", pol["date"]) and abs(sum(us_range[:2]) / 2 - pol["value"]) < 1e-8
+            if not confirmed:
+                pol["status"] = "pas_a_jour"
+                pol["note"] = "Communiqué Fed non relu aujourd'hui : dernière décision validée conservée."
     if c.get("rate_note"):
         metrics["policy"]["rate_note"] = c["rate_note"]
     if series:
@@ -365,7 +397,7 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
                         mm = None
                 if not mm:
                     if prev_t:
-                        target.update(value=prev_t["value"], label=prev_t["label"], status="a_verifier", checked=prev_t["checked"],
+                        target.update(value=prev_t["value"], label=t["label"].replace("{v}", f"{prev_t['value']:g}".replace(".", ",")), status="a_verifier", checked=prev_t["checked"],
                                       note="Valeur non relue aujourd'hui sur la page officielle : dernière valeur lue conservée.")
                     else:
                         target.update(value=None, label="n/d", status="nd")
@@ -392,7 +424,7 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
     else:
         metrics["real"] = {"value": None, "status": "nd"}
     if target.get("value") is not None and i.get("value") is not None:
-        metrics["gap"] = derived(i["value"] - target["value"], [i], "Inflation moins cible de la banque centrale")
+        metrics["gap"] = derived(i["value"] - target["value"], [i, target], "Inflation moins cible de la banque centrale")
     else:
         metrics["gap"] = {"value": None, "status": "nd"}
 
@@ -401,13 +433,16 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
 
     # --- réunions ---
     meetings = build_meetings(c, state, series)
+    if code == "US":
+        F.update_meetings(meetings, fed_decision, TODAY)
 
     # Fraîcheur du taux : la valeur est à jour si aucune réunion n'a eu lieu depuis sa date
     pol = metrics["policy"]
     if pol.get("value") is not None and pol.get("status") in ("ok", "ancien") and pol.get("date"):
         last_m = (meetings.get("last") or {}).get("date")
         age = days_old(pol["date"])
-        if last_m and pol["date"] < last_m and (TODAY - dt.date.fromisoformat(last_m)).days >= 2:
+        coverage = max(pol["date"], pol.get("verified_through") or "")
+        if last_m and coverage < last_m:
             pol["status"] = "ancien"
             pol["note"] = f"La source n'a pas encore publié de valeur postérieure à la réunion du {last_m}."
             log(code, pol.get("source", ""), "policy", pol["value"], "ANCIEN", f"réunion du {last_m} pas encore reflétée")
@@ -419,6 +454,13 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
             else:
                 pol["status"] = "ok"
                 pol.pop("note", None)
+
+    # Propagate the final freshness status, after the meeting check.
+    p, i = metrics["policy"], metrics["cpi"]
+    if p.get("value") is not None and i.get("value") is not None:
+        metrics["real"] = derived(p["value"] - i["value"], [p, i], "Taux directeur moins inflation sur un an")
+    if metrics.get("policy_12m", {}).get("value") is not None:
+        metrics["policy_12m"]["status"] = p.get("status", "nd")
 
     return ({"code": code, "name": c["name"], "geo": c["geo"], "cb": c["cb"], "currency": c["currency"],
              "governor": governor, "target": target, "metrics": metrics, "meetings": meetings}, hist)
@@ -542,6 +584,8 @@ def decision_at(series, meeting):
         return {"type": "hausse", "bp": diff, "new": after}
     if diff < 0:
         return {"type": "baisse", "bp": diff, "new": after}
+    if series[-1][0] <= meeting:
+        return {"type": "inconnue", "note": "entrée en vigueur après réunion non encore confirmée"}
     return {"type": "maintien", "bp": 0, "new": after}
 
 
