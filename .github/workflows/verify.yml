@@ -24,6 +24,9 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Vérifier la syntaxe JavaScript
         run: node --check docs/js/app.js
+      - name: Lecture réelle des communiqués Fed
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[live]'))
+        run: python tests/live_fed_check.py
       - name: Collecte réelle sans publication
         id: live
         if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[live]'))
@@ -70,6 +73,7 @@ jobs:
             tests/
             config/
             docs/
+            fed-evidence/
             .github/workflows/
             CLAUDE.md
             PROGRESS.md
