@@ -10,8 +10,8 @@ Données essentielles manquantes ou pas à jour : **3** (7%)
 | US | cible | 2 % (PCE) | OK | https://www.federalreserve.gov/faqs/economy_14400.htm | mention « 2 percent » retrouvée sur la page officielle |
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 19 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
-| CA | écart officiel/BIS | 2.75 vs 2.5 | ÉCART | contrôle BIS | la source officielle de la banque centrale est retenue |
-| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-11 |
+| CA | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-14 |
+| CA | policy | 2.5 | OK | Banque du Canada | date 2026-12-14 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
