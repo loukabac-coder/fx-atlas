@@ -11,7 +11,7 @@ Données essentielles manquantes ou pas à jour : **4** (10%)
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 19 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
 | CA | écart officiel/BIS | 2.75 vs 2.5 | ÉCART | contrôle BIS | la source officielle de la banque centrale est retenue |
-| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-14 |
+| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-15 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
@@ -39,8 +39,8 @@ Données essentielles manquantes ou pas à jour : **4** (10%)
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 17 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-14 |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-14 |
+| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-15 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-15 |
 | GB | cpi | 3.65 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
