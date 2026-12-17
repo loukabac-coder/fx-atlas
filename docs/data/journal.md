@@ -10,8 +10,8 @@ Données essentielles manquantes ou pas à jour : **5** (12%)
 | US | cible | 2 % (PCE) | OK | https://www.federalreserve.gov/faqs/economy_14400.htm | mention « 2 percent » retrouvée sur la page officielle |
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 19 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
-| CA | officiel = BIS | 2.75 | OK | contrôle BIS | au 2026-12-15 |
-| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-15 |
+| CA | officiel = BIS | 2.75 | OK | contrôle BIS | au 2026-12-16 |
+| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-16 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
@@ -136,23 +136,23 @@ Données essentielles manquantes ou pas à jour : **5** (12%)
 | -- | téléchargement | n/d | ERREUR | cible NZ | FetchError: https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/monetary-policy |
 | NZ | cible | 2 | À VÉRIFIER | https://www.rbnz.govt.nz/monetary-policy/about-monetary-poli | page injoignable |
 | NZ | dirigeant | Anna Breman | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
-| FX | EUR/AUD | 1.6723 | OK | BCE | date 2026-12-16 |
-| FX | EUR/BRL | 6.1585 | OK | BCE | date 2026-12-16 |
-| FX | EUR/CAD | 1.5461 | OK | BCE | date 2026-12-16 |
-| FX | EUR/CHF | 0.9326 | OK | BCE | date 2026-12-16 |
-| FX | EUR/CNY | 7.1843 | OK | BCE | date 2026-12-16 |
-| FX | EUR/CZK | 24.519 | OK | BCE | date 2026-12-16 |
-| FX | EUR/GBP | 0.83885 | OK | BCE | date 2026-12-16 |
-| FX | EUR/HUF | 367.48 | OK | BCE | date 2026-12-16 |
-| FX | EUR/IDR | 19708.26 | OK | BCE | date 2026-12-16 |
-| FX | EUR/INR | 98.5785 | OK | BCE | date 2026-12-16 |
-| FX | EUR/JPY | 173.42 | OK | BCE | date 2026-12-16 |
-| FX | EUR/KRW | 1446.65 | OK | BCE | date 2026-12-16 |
-| FX | EUR/MXN | 21.263 | OK | BCE | date 2026-12-16 |
-| FX | EUR/NOK | 10.8365 | OK | BCE | date 2026-12-16 |
-| FX | EUR/NZD | 2.0058 | OK | BCE | date 2026-12-16 |
-| FX | EUR/PLN | 4.4683 | OK | BCE | date 2026-12-16 |
-| FX | EUR/SEK | 11.3685 | OK | BCE | date 2026-12-16 |
-| FX | EUR/TRY | 54.8929 | OK | BCE | date 2026-12-16 |
-| FX | EUR/USD | 1.0704 | OK | BCE | date 2026-12-16 |
-| FX | EUR/ZAR | 18.9176 | OK | BCE | date 2026-12-16 |
+| FX | EUR/AUD | 1.6631 | OK | BCE | date 2026-12-17 |
+| FX | EUR/BRL | 6.1274 | OK | BCE | date 2026-12-17 |
+| FX | EUR/CAD | 1.5465 | OK | BCE | date 2026-12-17 |
+| FX | EUR/CHF | 0.9302 | OK | BCE | date 2026-12-17 |
+| FX | EUR/CNY | 7.1818 | OK | BCE | date 2026-12-17 |
+| FX | EUR/CZK | 24.495 | OK | BCE | date 2026-12-17 |
+| FX | EUR/GBP | 0.83848 | OK | BCE | date 2026-12-17 |
+| FX | EUR/HUF | 365.68 | OK | BCE | date 2026-12-17 |
+| FX | EUR/IDR | 19759.17 | OK | BCE | date 2026-12-17 |
+| FX | EUR/INR | 98.864 | OK | BCE | date 2026-12-17 |
+| FX | EUR/JPY | 172.65 | OK | BCE | date 2026-12-17 |
+| FX | EUR/KRW | 1440.18 | OK | BCE | date 2026-12-17 |
+| FX | EUR/MXN | 21.2684 | OK | BCE | date 2026-12-17 |
+| FX | EUR/NOK | 10.76 | OK | BCE | date 2026-12-17 |
+| FX | EUR/NZD | 2.0071 | OK | BCE | date 2026-12-17 |
+| FX | EUR/PLN | 4.4565 | OK | BCE | date 2026-12-17 |
+| FX | EUR/SEK | 11.3355 | OK | BCE | date 2026-12-17 |
+| FX | EUR/TRY | 54.9552 | OK | BCE | date 2026-12-17 |
+| FX | EUR/USD | 1.0711 | OK | BCE | date 2026-12-17 |
+| FX | EUR/ZAR | 18.9361 | OK | BCE | date 2026-12-17 |
