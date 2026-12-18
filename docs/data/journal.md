@@ -1,6 +1,6 @@
 ## Journal du robot FX Atlas
 
-Données essentielles manquantes ou pas à jour : **5** (12%)
+Données essentielles manquantes ou pas à jour : **6** (14%)
 
 | Pays | Donnée | Valeur | Statut | Source | Détail |
 |---|---|---|---|---|---|
@@ -25,22 +25,22 @@ Données essentielles manquantes ou pas à jour : **5** (12%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-17 |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-17 |
+| BR | officiel = BIS | 13.75 | OK | contrôle BIS | au 2026-12-18 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-18 |
 | BR | cpi | 4.63 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-17 |
-| XM | policy | 2.5 | OK | BCE | date 2026-12-17 |
+| XM | officiel = BIS | 2.5 | OK | contrôle BIS | au 2026-12-18 |
+| XM | policy | 2.5 | OK | BCE | date 2026-12-18 |
 | XM | cpi | 4.03 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 17 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-16 |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-16 |
+| GB | officiel = BIS | 4.0 | OK | contrôle BIS | au 2026-12-17 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-17 |
 | GB | cpi | 3.65 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
@@ -75,7 +75,8 @@ Données essentielles manquantes ou pas à jour : **5** (12%)
 | CZ | y10 | 5.242389 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | CZ | cible | 2 % (±1 pt) | OK | https://www.cnb.cz/en/monetary-policy/inflation-target/ | mention « 2% target » retrouvée sur la page officielle |
 | CZ | dirigeant | Aleš Michl | OK | Wikidata + site officiel | https://www.cnb.cz/en/about_cnb/bank-board/ |
-| CZ | calendrier | 16 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
+| CZ | calendrier | 9 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
+| CZ | policy | 4.0 | ANCIEN | BIS (Banque des règlements internationaux) | réunion du 2026-12-17 pas encore reflétée |
 | HU | policy | 5.5 | OK | BIS (Banque des règlements internationaux) | date 2026-12-09 |
 | HU | cpi | 1.96 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | HU | y10 | 5.44 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
