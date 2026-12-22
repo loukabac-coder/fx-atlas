@@ -17,6 +17,7 @@ import traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calendars  # noqa: E402
 import sources as S  # noqa: E402
+import ecb as E
 import fed as F  # noqa: E402
 from validate import check, check_fx  # noqa: E402
 
@@ -183,6 +184,11 @@ def main():
     if fed_decision:
         fed_decision["live"] = bool(fed_live)
 
+    ecb_live = safe("BCE communiqué officiel", E.fetch_latest, TODAY)
+    if ecb_live:
+        state["ecb_decision"] = ecb_live
+    state["ecb_live"] = bool(ecb_live)
+
     # ---------- 2. Inflation (BIS) ----------
     cpi = safe("BIS WS_LONG_CPI", S.bis_cpi_yoy, codes, start_hist[:7])
     cpi_series, cpi_url = cpi if cpi else ({}, None)
@@ -245,7 +251,7 @@ def main():
     dump(os.path.join(DATA, "log.json"), {"generated_at": NOW, "entries": LOG})
     dump(os.path.join(DATA, "state.json"), state)
     write_summary(share, missing)
-    if share > MAX_MISSING_SHARE:
+    if share > MAX_MISSING_SHARE or any(f"{code}:policy" in missing for code in ("US", "XM")):
         print(f"\nÉCHEC : {share:.0%} des données essentielles manquent ou ne sont pas à jour : {missing}")
         return 1
     print(f"\nTerminé : {len(missing)} donnée(s) essentielle(s) manquante(s) ou pas à jour.")
@@ -319,7 +325,13 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
             # unchanged official decision. Keep its actual observation date.
             if prev and prev.get("date", "") > cand["date"] and prev.get("value") == cand["value"]:
                 cand = dict(prev, **{k: v for k, v in direct.items() if k not in ("date", "source", "series", "url")})
+    ed = state.get("ecb_decision") if code == "XM" else None
+    if ed and state.get("ecb_live") and ed["effective_date"] <= iso(TODAY):
+        if not cand or cand["date"] <= ed["effective_date"] or abs(cand["value"] - ed["value"]) > .005:
+            cand = dict(ed, date=ed["effective_date"], verified_through=ed["announcement_date"])
     metrics["policy"] = accept_metric("policy", code, cand, state)
+    if ed and state.get("ecb_live") and ed["effective_date"] <= iso(TODAY) and metrics["policy"].get("status") == "ok":
+        series = sorted({**{d:v for d,v in series if d < ed["effective_date"]}, metrics["policy"]["date"]:metrics["policy"]["value"]}.items())
     if code == "US":
         pol = metrics["policy"]
         # Never publish an unvalidated candidate in the historical chart.
@@ -435,6 +447,15 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
     meetings = build_meetings(c, state, series)
     if code == "US":
         F.update_meetings(meetings, fed_decision, TODAY)
+
+    if ed:
+        F.update_meetings(meetings, dict(ed, range=None), TODAY)
+        if ed["effective_date"] > iso(TODAY):
+            metrics["policy"]["rate_note"] = f"Taux annoncé : {ed['value']:.2f} % ; entrée en vigueur le {ed['effective_date']}."
+    if code == "XM" and not state.get("ecb_live"):
+        metrics["policy"]["status"] = "pas_a_jour"
+    if code in ("US", "XM") and (meetings.get("last") or {}).get("decision", {}).get("method") != "official_statement":
+        metrics["policy"]["status"] = "pas_a_jour"
 
     # Fraîcheur du taux : la valeur est à jour si aucune réunion n'a eu lieu depuis sa date
     pol = metrics["policy"]
@@ -586,7 +607,7 @@ def decision_at(series, meeting):
         return {"type": "baisse", "bp": diff, "new": after}
     if series[-1][0] <= meeting:
         return {"type": "inconnue", "note": "entrée en vigueur après réunion non encore confirmée"}
-    return {"type": "maintien", "bp": 0, "new": after}
+    return {"type": "inconnue", "note": "Maintien non confirmé par un communiqué officiel"}
 
 
 def build_fx(C, fx_series, fx_url, state, countries):
