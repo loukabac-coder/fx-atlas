@@ -331,7 +331,7 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
             cand = dict(ed, date=ed["effective_date"], verified_through=ed["announcement_date"])
     metrics["policy"] = accept_metric("policy", code, cand, state)
     if ed and state.get("ecb_live") and ed["effective_date"] <= iso(TODAY) and metrics["policy"].get("status") == "ok":
-        series = sorted({**{d:v for d,v in series if d < ed["effective_date"]}, metrics["policy"]["date"]:metrics["policy"]["value"]}.items())
+        series = sorted({**{d:v for d,v in series if d < ed["effective_date"]}, ed["effective_date"]:ed["value"], metrics["policy"]["date"]:metrics["policy"]["value"]}.items())
     if code == "US":
         pol = metrics["policy"]
         # Never publish an unvalidated candidate in the historical chart.
@@ -457,6 +457,10 @@ def build_country(c, state, bis_rates, bis_url, official, us_range, cpi_series, 
     if code in ("US", "XM") and (meetings.get("last") or {}).get("decision", {}).get("method") != "official_statement":
         metrics["policy"]["status"] = "pas_a_jour"
 
+    last_decision = (meetings.get("last") or {}).get("decision", {})
+    if last_decision.get("type") == "inconnue" or (code == "US" and not (fed_decision or {}).get("live")):
+        metrics["policy"]["status"] = "pas_a_jour"
+        metrics["policy"]["note"] = "Dernière décision non confirmée : vérifier le communiqué officiel."
     # Fraîcheur du taux : la valeur est à jour si aucune réunion n'a eu lieu depuis sa date
     pol = metrics["policy"]
     if pol.get("value") is not None and pol.get("status") in ("ok", "ancien") and pol.get("date"):
