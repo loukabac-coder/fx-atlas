@@ -11,8 +11,8 @@ Données essentielles manquantes ou pas à jour : **7** (17%)
 | US | cible | 2 % (PCE) | OK | https://www.federalreserve.gov/faqs/economy_14400.htm | mention « 2 percent » retrouvée sur la page officielle |
 | US | dirigeant | Kevin Warsh | OK | Wikidata + site officiel | https://www.federalreserve.gov/aboutthefed/bios/board/default.htm |
 | US | calendrier | 19 dates | OK | https://www.federalreserve.gov/monetarypolicy/fomccalendars. |  |
-| CA | officiel = BIS | 2.75 | OK | contrôle BIS | au 2026-12-18 |
-| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-18 |
+| CA | officiel = BIS | 2.75 | OK | contrôle BIS | au 2026-12-21 |
+| CA | policy | 2.75 | OK | Banque du Canada | date 2026-12-21 |
 | CA | cpi | 3.09 | OK | BIS (indices de prix nationaux) | date 2026-10 |
 | CA | y10 | 3.723 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | -- | téléchargement | n/d | ERREUR | cible CA | FetchError: https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/ -> HTTP  |
@@ -87,9 +87,11 @@ Données essentielles manquantes ou pas à jour : **7** (17%)
 | HU | policy | 5.5 | ANCIEN | BIS (Banque des règlements internationaux) | réunion du 2026-12-15 pas encore reflétée |
 | TR | policy | 36.0 | OK | BIS (Banque des règlements internationaux) | date 2026-12-04 |
 | TR | cpi | 29.77 | OK | BIS (indices de prix nationaux) | date 2026-10 |
-| TR | cible | 5 % (cible de moyen terme) | OK | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu | mention « 5 » retrouvée sur la page officielle |
-| TR | dirigeant | Fatih Karahan | OK | Wikidata + site officiel | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Remarks+by+Gove |
-| TR | calendrier | 12 dates | OK | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu |  |
+| -- | téléchargement | n/d | ERREUR | cible TR | FetchError: https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Core+Functions/Mo |
+| TR | cible | 5 | À VÉRIFIER | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu | page injoignable |
+| -- | téléchargement | n/d | ERREUR | page dirigeant TR | FetchError: https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Rem |
+| TR | dirigeant | Fatih Karahan | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
+| TR | calendrier | n/d | GARDÉ | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu | FetchError: https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Cal |
 | TR | policy | 36.0 | ANCIEN | BIS (Banque des règlements internationaux) | réunion du 2026-12-10 pas encore reflétée |
 | ZA | policy | 7.25 | OK | BIS (Banque des règlements internationaux) | date 2026-12-11 |
 | ZA | cpi | 5.22 | OK | BIS (indices de prix nationaux) | date 2026-10 |
