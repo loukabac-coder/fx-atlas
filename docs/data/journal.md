@@ -1,11 +1,10 @@
 ## Journal du robot FX Atlas
 
-Données essentielles manquantes ou pas à jour : **38** (90%)
+Données essentielles manquantes ou pas à jour : **37** (88%)
 
 | Pays | Donnée | Valeur | Statut | Source | Détail |
 |---|---|---|---|---|---|
 | -- | téléchargement | n/d | ERREUR | BIS WS_CBPOL | FetchError: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+CA+MX+BR+XM+G |
-| -- | téléchargement | n/d | ERREUR | BCE FM DFR | FetchError: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV -> ReadT |
 | -- | téléchargement | n/d | ERREUR | BIS WS_LONG_CPI | FetchError: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+CA+MX+BR+X |
 | US | policy | 4.125 | OK | Réserve fédérale — communiqué FOMC et note d'application | date 2026-12-10 |
 | US | cpi | 3.74 | GARDÉE | BIS (indices de prix nationaux) | source muette |
@@ -33,7 +32,7 @@ Données essentielles manquantes ou pas à jour : **38** (90%)
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | policy | 2.75 | GARDÉE | BCE | source muette |
+| XM | policy | 2.75 | OK | BCE | date 2026-12-24 |
 | XM | cpi | 4.03 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
