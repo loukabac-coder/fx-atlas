@@ -26,13 +26,13 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-25 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-26 |
 | BR | cpi | 4.63 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | policy | 2.75 | OK | BCE | date 2026-12-25 |
+| XM | policy | 2.75 | OK | BCE | date 2026-12-26 |
 | XM | cpi | 4.03 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
