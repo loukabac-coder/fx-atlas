@@ -1,13 +1,11 @@
 ## Journal du robot FX Atlas
 
-Données essentielles manquantes ou pas à jour : **38** (90%)
+Données essentielles manquantes ou pas à jour : **37** (88%)
 
 | Pays | Donnée | Valeur | Statut | Source | Détail |
 |---|---|---|---|---|---|
 | -- | téléchargement | n/d | ERREUR | BIS WS_CBPOL | FetchError: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US+CA+MX+BR+XM+G |
-| -- | téléchargement | n/d | ERREUR | BCE FM DFR | FetchError: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV -> ReadT |
 | -- | téléchargement | n/d | ERREUR | BIS WS_LONG_CPI | FetchError: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.US+CA+MX+BR+X |
-| -- | téléchargement | n/d | ERREUR | BCE EXR | FetchError: https://data-api.ecb.europa.eu/service/data/EXR/D.AUD+BRL+CAD+CHF+CNY+CZK+GBP+ |
 | US | policy | 4.125 | OK | Réserve fédérale — communiqué FOMC et note d'application | date 2026-12-10 |
 | US | cpi | 3.74 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | US | y10 | 4.97 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
@@ -34,7 +32,7 @@ Données essentielles manquantes ou pas à jour : **38** (90%)
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | policy | 2.75 | GARDÉE | BCE | source muette |
+| XM | policy | 2.75 | OK | BCE | date 2026-12-29 |
 | XM | cpi | 4.03 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
@@ -131,23 +129,23 @@ Données essentielles manquantes ou pas à jour : **38** (90%)
 | -- | téléchargement | n/d | ERREUR | cible NZ | FetchError: https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/monetary-policy |
 | NZ | cible | 2 | À VÉRIFIER | https://www.rbnz.govt.nz/monetary-policy/about-monetary-poli | page injoignable |
 | NZ | dirigeant | Anna Breman | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
-| FX | EUR/AUD | 1.6412 | GARDÉE | BCE |  |
-| FX | EUR/BRL | 6.0418 | GARDÉE | BCE |  |
-| FX | EUR/CAD | 1.5362 | GARDÉE | BCE |  |
-| FX | EUR/CHF | 0.9249 | GARDÉE | BCE |  |
-| FX | EUR/CNY | 7.1433 | GARDÉE | BCE |  |
-| FX | EUR/CZK | 24.493 | GARDÉE | BCE |  |
-| FX | EUR/GBP | 0.83718 | GARDÉE | BCE |  |
-| FX | EUR/HUF | 365.58 | GARDÉE | BCE |  |
-| FX | EUR/IDR | 19709.66 | GARDÉE | BCE |  |
-| FX | EUR/INR | 99.3505 | GARDÉE | BCE |  |
-| FX | EUR/JPY | 173.21 | GARDÉE | BCE |  |
-| FX | EUR/KRW | 1427.52 | GARDÉE | BCE |  |
-| FX | EUR/MXN | 21.322 | GARDÉE | BCE |  |
-| FX | EUR/NOK | 10.664 | GARDÉE | BCE |  |
-| FX | EUR/NZD | 1.9855 | GARDÉE | BCE |  |
-| FX | EUR/PLN | 4.4243 | GARDÉE | BCE |  |
-| FX | EUR/SEK | 11.238 | GARDÉE | BCE |  |
-| FX | EUR/TRY | 55.1905 | GARDÉE | BCE |  |
-| FX | EUR/USD | 1.0695 | GARDÉE | BCE |  |
-| FX | EUR/ZAR | 18.9841 | GARDÉE | BCE |  |
+| FX | EUR/AUD | 1.6424 | OK | BCE | date 2026-12-28 |
+| FX | EUR/BRL | 6.0621 | OK | BCE | date 2026-12-28 |
+| FX | EUR/CAD | 1.5321 | OK | BCE | date 2026-12-28 |
+| FX | EUR/CHF | 0.9237 | OK | BCE | date 2026-12-28 |
+| FX | EUR/CNY | 7.1355 | OK | BCE | date 2026-12-28 |
+| FX | EUR/CZK | 24.518 | OK | BCE | date 2026-12-28 |
+| FX | EUR/GBP | 0.83538 | OK | BCE | date 2026-12-28 |
+| FX | EUR/HUF | 365.85 | OK | BCE | date 2026-12-28 |
+| FX | EUR/IDR | 19696.93 | OK | BCE | date 2026-12-28 |
+| FX | EUR/INR | 99.8255 | OK | BCE | date 2026-12-28 |
+| FX | EUR/JPY | 173.58 | OK | BCE | date 2026-12-28 |
+| FX | EUR/KRW | 1430.08 | OK | BCE | date 2026-12-28 |
+| FX | EUR/MXN | 21.3089 | OK | BCE | date 2026-12-28 |
+| FX | EUR/NOK | 10.6288 | OK | BCE | date 2026-12-28 |
+| FX | EUR/NZD | 1.9853 | OK | BCE | date 2026-12-28 |
+| FX | EUR/PLN | 4.443 | OK | BCE | date 2026-12-28 |
+| FX | EUR/SEK | 11.2335 | OK | BCE | date 2026-12-28 |
+| FX | EUR/TRY | 55.1446 | OK | BCE | date 2026-12-28 |
+| FX | EUR/USD | 1.0677 | OK | BCE | date 2026-12-28 |
+| FX | EUR/ZAR | 19.0743 | OK | BCE | date 2026-12-28 |
