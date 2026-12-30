@@ -38,7 +38,7 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 17 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-24 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-29 |
 | GB | cpi | 3.65 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
