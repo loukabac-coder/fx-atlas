@@ -32,13 +32,13 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | policy | 2.75 | OK | BCE | date 2026-12-30 |
+| XM | policy | 2.75 | OK | BCE | date 2026-12-31 |
 | XM | cpi | 4.03 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
 | XM | dirigeant | Christine Lagarde | OK | Wikidata + site officiel | https://www.ecb.europa.eu/ecb/orga/decisions/eb/html/index.en.html |
 | XM | calendrier | 17 dates | OK | https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.e |  |
-| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-29 |
+| GB | policy | 4.0 | OK | Banque d'Angleterre | date 2026-12-30 |
 | GB | cpi | 3.65 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | GB | y10 | 5.1974 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | GB | cible | 2 % (IPC) | OK | https://www.bankofengland.co.uk/monetary-policy/inflation | mention « 2% target » retrouvée sur la page officielle |
@@ -114,9 +114,9 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | KR | calendrier | 11 dates | OK | https://www.bok.or.kr/eng/main/contents.do?menuNo=400020 |  |
 | ID | policy | 6.0 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | ID | cpi | 3.23 | GARDÉE | BIS (indices de prix nationaux) | source muette |
-| ID | cible | 2,5 % (±1 pt) | À VÉRIFIER | https://www.bi.go.id/en/fungsi-utama/moneter/inflasi/default | mention introuvable |
+| ID | cible | 2,5 % (±1 pt) | OK | https://www.bi.go.id/en/fungsi-utama/moneter/inflasi/default | mention « 2.5% » retrouvée sur la page officielle |
 | ID | dirigeant | n/d | N/D | Wikidata |  |
-| ID | calendrier | n/d | GARDÉ | https://www.bi.go.id/en/publikasi/kalender/default.aspx | aucune date lue |
+| ID | calendrier | 12 dates | OK | https://www.bi.go.id/en/publikasi/kalender/default.aspx |  |
 | AU | policy | 4.85 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | AU | cpi | 3.92 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | AU | y10 | 4.993 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
