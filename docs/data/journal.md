@@ -26,13 +26,13 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | MX | cible | 3 % (±1 pt) | À VÉRIFIER | https://www.banxico.org.mx/ | mention introuvable |
 | MX | dirigeant | Victoria Rodríguez Ceja | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | MX | calendrier | 8 dates | OK | https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-d |  |
-| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2026-12-31 |
+| BR | policy | 13.75 | OK | Banco Central do Brasil | date 2027-01-01 |
 | BR | cpi | 4.63 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | BR | y10 | 9.29 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | BR | cible | 3 % (±1,5 pt) | À VÉRIFIER | https://www.bcb.gov.br/en/monetarypolicy/inflationtargeting | mention introuvable |
 | BR | dirigeant | Roberto Campos Neto | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | BR | calendrier | 11 dates | OK | https://www.bcb.gov.br/api/servico/sitebcb/copom/comunicados |  |
-| XM | policy | 2.75 | OK | BCE | date 2026-12-31 |
+| XM | policy | 2.75 | OK | BCE | date 2027-01-01 |
 | XM | cpi | 4.03 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | XM | y10 | 4.010197 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | XM | cible | 2 % (IPCH, moyen terme) | OK | https://www.ecb.europa.eu/mopo/strategy/html/index.en.html | mention « aiming for 2% inflation » retrouvée sur la page officielle |
@@ -55,7 +55,7 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | SE | y10 | 3.03214 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | SE | cible | 2 % (IPCF) | OK | https://www.riksbank.se/en-gb/monetary-policy/the-inflation- | mention « 2 per cent for the CPIF » retrouvée sur la page officielle |
 | SE | dirigeant | Erik Thedéen | OK | Wikidata + site officiel | https://www.riksbank.se/en-gb/about-the-riksbank/organisation/the-executive-board/ |
-| SE | calendrier | 9 dates | OK | https://www.riksbank.se/en-gb/press-and-published/calendar/ |  |
+| SE | calendrier | 8 dates | OK | https://www.riksbank.se/en-gb/press-and-published/calendar/ |  |
 | NO | policy | 4.5 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | NO | cpi | 3.57 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | NO | y10 | 4.1704 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
@@ -72,17 +72,18 @@ Données essentielles manquantes ou pas à jour : **37** (88%)
 | CZ | y10 | 5.242389 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | CZ | cible | 2 % (±1 pt) | OK | https://www.cnb.cz/en/monetary-policy/inflation-target/ | mention « 2% target » retrouvée sur la page officielle |
 | CZ | dirigeant | Aleš Michl | OK | Wikidata + site officiel | https://www.cnb.cz/en/about_cnb/bank-board/ |
-| CZ | calendrier | 9 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
+| CZ | calendrier | 8 dates | OK | https://www.cnb.cz/en/monetary-policy/bank-board-decisions/ |  |
 | HU | policy | 5.5 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | HU | cpi | 1.96 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | HU | y10 | 5.44 | OK | OCDE (taux à long terme, moyenne mensuelle) | date 2026-11 |
 | HU | cible | 3.0 | OK | https://www.mnb.hu/en | valeur lue sur la page officielle |
-| HU | dirigeant | Mihály Varga | OK | Wikidata + site officiel | https://www.mnb.hu/en/pressroom/press-releases/press-releases-2026 |
+| HU | dirigeant | Mihály Varga | NON CONFIRMÉ | Wikidata | nom absent des pages officielles vérifiées |
 | HU | calendrier | 21 dates | OK | https://www.mnb.hu/en/monetary-policy/the-monetary-council |  |
 | TR | policy | 36.0 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | TR | cpi | 29.77 | GARDÉE | BIS (indices de prix nationaux) | source muette |
 | TR | cible | 5 % (cible de moyen terme) | OK | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu | mention « 5 » retrouvée sur la page officielle |
-| TR | dirigeant | Fatih Karahan | OK | Wikidata + site officiel | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Remarks+by+Gove |
+| -- | téléchargement | n/d | ERREUR | page dirigeant TR | FetchError: https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Announcements/Rem |
+| TR | dirigeant | Fatih Karahan | NON CONFIRMÉ | Wikidata | pages officielles injoignables |
 | TR | calendrier | 12 dates | OK | https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu |  |
 | ZA | policy | 7.25 | GARDÉE | BIS (Banque des règlements internationaux) | source muette |
 | ZA | cpi | 5.22 | GARDÉE | BIS (indices de prix nationaux) | source muette |
